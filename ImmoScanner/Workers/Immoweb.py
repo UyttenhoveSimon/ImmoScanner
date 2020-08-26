@@ -13,14 +13,14 @@ import logging
 class Immoweb(RealEstateWorker):
 
     def fill_empty_fields(self, real_estate_research: RealEstateResearch):
-        if real_estate_research.louer_acheter is None:
-            real_estate_research.louer_acheter = "a-vendre"
+        if real_estate_research.rent_or_buy is None:
+            real_estate_research.rent_or_buy = "a-vendre"
 
-        if real_estate_research.type_bien is None:
-            real_estate_research.type_bien = "maison"
+        if real_estate_research.type is None:
+            real_estate_research.type = "maison"
 
-        if real_estate_research.pays is None:
-            real_estate_research.pays = "Belgique"
+        if real_estate_research.country is None:
+            real_estate_research.country = "Belgique"
 
     def get_soupe(self, url):
         self.driver.get(url) # TODO : parfois echoue avec dns error, à gerer
@@ -33,7 +33,7 @@ class Immoweb(RealEstateWorker):
 
         self.fill_empty_fields(real_estate_research)
 
-        url = self.creation_url(real_estate_research)
+        url = self.url_builder(real_estate_research)
         logging.info(url)
         
         try:
@@ -41,7 +41,7 @@ class Immoweb(RealEstateWorker):
             nombre_pages = self.get_page_number(soup)
 
             for page in range(1, nombre_pages + 1):
-                url = self.creation_url(real_estate_research, page)
+                url = self.url_builder(real_estate_research, page)
                 soup = self.get_soupe(url)
                 findings = soup.find_all("article", {"card card--result card--xl"} )
 
@@ -88,7 +88,7 @@ class Immoweb(RealEstateWorker):
 
         return real_estate_item
 
-    def creation_url(self, real_estate_research: RealEstateResearch, page = 1):
+    def url_builder(self, real_estate_research: RealEstateResearch, page = 1):
         if page != 1:
             return f"https://www.immoweb.be/fr/recherche/{real_estate_research.type_bien}/{real_estate_research.louer_acheter}/{real_estate_research.ville}/{real_estate_research.code_postal}?countries=BE&page={page}"
 
