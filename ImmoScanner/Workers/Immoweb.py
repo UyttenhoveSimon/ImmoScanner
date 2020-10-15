@@ -1,13 +1,11 @@
+import logging
 import re
 
-from Means.RealEstateResearchResult import RealEstateResearchResult
-from Workers.RealEstateWorker import RealEstateWorker
-from Means.RealEstateResearch import RealEstateResearch
-from selenium.webdriver.firefox.options import Options
-from selenium.webdriver.common.by import By
-from bs4 import BeautifulSoup
 from price_parser import Price
-import logging
+
+from ImmoScanner.Means.RealEstateResearch import RealEstateResearch
+from ImmoScanner.Means.RealEstateResearchResult import RealEstateResearchResult
+from ImmoScanner.Workers.RealEstateWorker import RealEstateWorker
 
 
 class Immoweb(RealEstateWorker):
@@ -35,9 +33,9 @@ class Immoweb(RealEstateWorker):
 
         try:
             soup = self.get_soupe(url)
-            nombre_pages = self.get_page_number(soup)
+            pages_number = self.get_page_number(soup)
 
-            for page in range(1, nombre_pages + 1):
+            for page in range(1, pages_number + 1):
                 url = self.url_builder(real_estate_research, page)
                 soup = self.get_soupe(url)
                 findings = soup.find_all("article", {"card card--result card--xl"})
