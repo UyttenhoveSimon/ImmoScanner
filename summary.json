@@ -1,0 +1,298 @@
+[
+  {
+    "portal": "bienici.com",
+    "terms": {
+      "postal_code": "69001",
+      "city": "Lyon",
+      "type": "any"
+    },
+    "url": "https://www.bienici.com/realEstateAds.json?filters=%7B%22size%22%3A24%2C%22from%22%3A0%2C%22page%22%3A1%2C%22filterType%22%3A%22buy%22%2C%22propertyType%22%3A%5B%22house%22%2C%22flat%22%5D%2C%22onTheMarket%22%3A%5Btrue%5D%2C%22sortBy%22%3A%22relevance%22%2C%22sortOrder%22%3A%22desc%22%2C%22zoneIdsByTypes%22%3A%7B%22zoneIds%22%3A%5B%22-10690%22%5D%7D%7D",
+    "zones": {
+      "69001": [
+        "-10690"
+      ]
+    },
+    "bytes": 304174,
+    "rung": "requests",
+    "bot_wall": [],
+    "listings": 26,
+    "priced": 26,
+    "measured": 26,
+    "samples": [
+      {
+        "url": "https://www.bienici.com/annonce/netty-pietrapolis-appt-52740",
+        "description": "Croix-Paquet - Bijou de 127 m² - Dernier étage - 3 chambres — Lyon 1er - Croix-Paquet | Dernier étage | 127 m2 Carrez | 3 chambres<br>&gt;&gt; Exclusivité Pietrapolis Immobilier<br>Idéalement situé entre Croix-Paquet et les Quais du Rhône, découvrez cet appartement traversant de 127 m2 Carrez (146m2 au sol) qui conjugue à la perfection caractère de l'ancien, rénovation contemporaine et emplacement central.<br>Installé au 5ème et dernier étage d'un immeuble du XVIIIe siècle type Soufflot et rénové en 2021, l'appartement profite de volumes généreux, de belles lumières tout au long de la journée, d'une organisation agréable de ses espaces, de vues ouvertes sur les toits et le parc de Croix Paquet et d'un calme rare en centre-ville.<br>La vaste pièce de vie d'environ 55 m2 réunit séjour, cuisine avec îlot et espace dînatoire. Un lieu conçu pour recevoir, partager et profiter de soirées plus douces autour de la cheminée d'époque grâce à une installation bio-éthanol intégrée.<br>L'espace nuit comprend trois grandes chambres de 28, 21 et 13 m2, avec dressing et rangements intégrés. Une mezzanine fermée de 13 m2 complète l'ensemble pou y installer bureau, salon TV, espace famille ou chambre d'appoint selon les besoins.<br>Les atouts de cet appartement<br>- Dernier étage, traversant Est/Ouest ;<br>- Calme, lumière et vues ouvertes en plein coeur de Lyon ;<br>- Matériaux anciens préservés et finitions soignées ;<br>- Rénovation complète, aucun travaux à prévoir ;<br>- DPE C / GES A ;<br>- Cave de 7 m2 et local vélos sécurisé ;<br>- Faibles charges : 970€ / an.<br>Au pied des pentes de la Croix-Rousse, accès immédiat aux commerces, écoles, transports, quais du Rhône et Presqu'île. Appartement situé au 5e et dernier étage, sans ascenseur, au sein d'une copropriété de 13 lots d'habitation. Taxe foncière : 911€. Honoraires à la charge du vendeur.<br>Pour plus d'informations ou organiser une visite, contactez Cédric Lecerf au <span class=\"importDescriptionDecorator\" data-type=\"phone\">06 23 18 93 18</span> ou par email à <span class=\"importDescriptionDecorator\" data-type=\"email\">c.lecerf@pietrapolis.fr</span><br>Honoraires à la charge du vendeur.  Dans une copropriété de 13 lots. Aucune procédure n'est en cours. Classe énergie C, Classe climat A Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1480.00 € et 2050.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. <br>Votre conseiller Pietrapolis Lyon 7 : Cédric LECERF<br>Agent commercial (Entreprise individuelle)  <br>  RSAC 523 080 547",
+        "price": 675000,
+        "price_text": "675,000 €",
+        "id": "netty-pietrapolis-appt-52740",
+        "currency": "EUR",
+        "platform": "bienici.com",
+        "source": "",
+        "posted_date": "2026-11-08T22:51:12.397Z",
+        "postal_code": "69001",
+        "city": "Lyon 1er",
+        "type": "flat",
+        "livable_square_meters": 127,
+        "land_square_meters": 0,
+        "bedrooms_number": 3,
+        "rooms_number": 4,
+        "latitude": 45.77109,
+        "longitude": 4.836779,
+        "is_project": false,
+        "price_min": 0,
+        "price_max": 0,
+        "epc": "C",
+        "previous_price": 0,
+        "condition": "",
+        "condition_reasons": []
+      },
+      {
+        "url": "https://www.bienici.com/annonce/netty-company34101kmq-appt-2913",
+        "description": "SOUS-OFFRE T3 canut traversant avec ascenseur — SOUS-OFFRE POURQUOI PAS vivre dans un canut traversant et lumineux, au 3? étage avec ascenseur, au coeur des Pentes de la Croix-Rousse ?<br>Un appartement refait à neuf, avec tout le charme du canut : 3,60 m sous plafond, poutres et pierres apparentes.<br>Une grande pièce de vie de 50 m² avec cuisine ouverte et îlot central, baignée de lumière, avec une petite vue sur la ville.<br>Surface Carrez de 70 m², plus 2 mezzanines.<br>Disposition : 1 pièce de vie avec cuisine ouverte, 1 chambre avec placard, 1 salle d'eau avec douche à l'italienne et WC. Possibilité de créer très simplement une deuxième chambre en montant une cloison.<br>Les +<br>- Traversant Est / Ouest<br>- 3? étage avec ascenseur, rare dans les Pentes<br>- Refait à neuf, clés en main<br>- 3,60 m sous plafond, poutres et pierres apparentes<br>- 2 mezzanines et nombreux rangements<br>- Potentiel T3 très simple à créer<br>- Double vitrage et chauffage individuel gaz<br>- Toiture refaite en 2021<br>Appartement situé au 3? étage avec ascenseur.<br>Charges mensuelles de copropriété de 97€<br>Taxe foncière annuelle de 765€<br>Photos meublées non contractuelles – IA<br>Un appartement plein de cachet, idéal pour un couple ou une jeune famille qui cherche le charme des Pentes sans les travaux.<br>Contactez-moi sans tarder pour organiser une visite !<br>Antoine LECANU<br><span class=\"importDescriptionDecorator\" data-type=\"phone\">07 82 85 21 26</span><br>Instagram @antoine_pourquoipasvous<br>POURQUOI PAS VOUS ?<br>Honoraires à la charge du vendeur.  Dans une copropriété de 18 lots. Aucune procédure n'est en cours. Classe énergie D, Classe climat D Montant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1330.00 € et 1860.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr. <br>Votre conseiller Pourquoi Pas Vous Immobilier : Antoine LECANU<br>Agent commercial (Entreprise individuelle).<br>Visite virtuelle vidéo disponible sur notre compte Instagram @pourquoi_pas_vous_immo",
+        "price": 350000,
+        "price_text": "350,000 €",
+        "id": "netty-company34101kmq-appt-2913",
+        "currency": "EUR",
+        "platform": "bienici.com",
+        "source": "",
+        "posted_date": "2026-11-10T00:26:12.678Z",
+        "postal_code": "69001",
+        "city": "Lyon 1er",
+        "type": "flat",
+        "livable_square_meters": 70,
+        "land_square_meters": 0,
+        "bedrooms_number": 2,
+        "rooms_number": 3,
+        "latitude": 45.770697,
+        "longitude": 4.833277,
+        "is_project": false,
+        "price_min": 0,
+        "price_max": 0,
+        "epc": "D",
+        "previous_price": 0,
+        "condition": "",
+        "condition_reasons": []
+      }
+    ]
+  },
+  {
+    "portal": "leboncoin.fr",
+    "terms": {
+      "postal_code": "69001",
+      "city": "Lyon",
+      "type": "any"
+    },
+    "url": "https://www.leboncoin.fr/recherche?category=9&locations=Lyon_69001&real_estate_type=1%2C2&page=1",
+    "zones": null,
+    "bytes": 1571,
+    "rung": "browser",
+    "bot_wall": [
+      "captcha-delivery.com",
+      "geo.captcha"
+    ],
+    "read_error": "BotWallError: leboncoin.fr served an anti-bot challenge (captcha-delivery.com); no listing can be read from this page",
+    "listings": 0,
+    "priced": 0,
+    "measured": 0,
+    "samples": []
+  },
+  {
+    "portal": "seloger.com",
+    "terms": {
+      "url": "https://www.seloger.com/immobilier/achat/immo-lyon-69/"
+    },
+    "url": "https://www.seloger.com/immobilier/achat/immo-lyon-69/?page=1",
+    "zones": null,
+    "bytes": 1533,
+    "rung": "browser",
+    "bot_wall": [
+      "captcha-delivery.com",
+      "geo.captcha"
+    ],
+    "read_error": "BotWallError: seloger.com served an anti-bot challenge (captcha-delivery.com); no listing can be read from this page",
+    "listings": 0,
+    "priced": 0,
+    "measured": 0,
+    "samples": []
+  },
+  {
+    "portal": "pap.fr",
+    "terms": {
+      "url": "https://www.pap.fr/annonce/vente-immobiliere-lyon-69-g43590"
+    },
+    "url": "https://www.pap.fr/annonce/vente-immobiliere-lyon-69-g43590",
+    "zones": null,
+    "bytes": 6280,
+    "rung": "browser",
+    "bot_wall": [
+      "/cdn-cgi/challenge-platform"
+    ],
+    "read_error": "BotWallError: pap.fr served an anti-bot challenge (/cdn-cgi/challenge-platform); no listing can be read from this page",
+    "listings": 0,
+    "priced": 0,
+    "measured": 0,
+    "samples": []
+  },
+  {
+    "portal": "kleinanzeigen.de",
+    "terms": {
+      "postal_code": "10115",
+      "city": "Berlin",
+      "type": "apartment"
+    },
+    "url": "https://www.kleinanzeigen.de/s-suchanfrage.html?categoryId=196&locationStr=10115&radius=0&pageNum=1&action=find",
+    "zones": null,
+    "bytes": 878006,
+    "rung": "curl_cffi",
+    "bot_wall": [],
+    "listings": 27,
+    "priced": 26,
+    "measured": 27,
+    "samples": [
+      {
+        "url": "https://www.kleinanzeigen.de/s-anzeige/zwei-grundbuecher-eine-vermietete-altbauetage-am-arkonaplatz/3576258177-196-9668",
+        "description": "Zwei Grundbücher, eine vermietete Altbauetage am Arkonaplatz — Im zweiten Obergeschoss eines gründerzeitlichen Vorderhauses in Berlin-Mitte stehen zwei...",
+        "price": "410000",
+        "price_text": "410.000 €",
+        "id": "3576258177",
+        "currency": "EUR",
+        "platform": "kleinanzeigen.de",
+        "source": "",
+        "posted_date": "",
+        "postal_code": "10115",
+        "city": "Mitte",
+        "type": "",
+        "livable_square_meters": 93,
+        "land_square_meters": 0,
+        "bedrooms_number": 0,
+        "rooms_number": 3.0,
+        "latitude": null,
+        "longitude": null,
+        "is_project": false,
+        "price_min": 0,
+        "price_max": 0,
+        "epc": "",
+        "previous_price": 0,
+        "condition": "",
+        "condition_reasons": []
+      },
+      {
+        "url": "https://www.kleinanzeigen.de/s-anzeige/berliner-altbau-am-arkonaplatz-zwei-einheiten-auf-einer-etage/3576258078-196-9668",
+        "description": "Berliner Altbau am Arkonaplatz | Zwei Einheiten auf einer Etage — Wer vermieteten Altbaubestand in Berlin-Mitte sucht, findet hier ein Angebot über eine ganze Etage....",
+        "price": "410000",
+        "price_text": "410.000 €",
+        "id": "3576258078",
+        "currency": "EUR",
+        "platform": "kleinanzeigen.de",
+        "source": "",
+        "posted_date": "",
+        "postal_code": "10115",
+        "city": "Mitte",
+        "type": "",
+        "livable_square_meters": 93,
+        "land_square_meters": 0,
+        "bedrooms_number": 0,
+        "rooms_number": 3.0,
+        "latitude": null,
+        "longitude": null,
+        "is_project": false,
+        "price_min": 0,
+        "price_max": 0,
+        "epc": "",
+        "previous_price": 0,
+        "condition": "",
+        "condition_reasons": []
+      }
+    ]
+  },
+  {
+    "portal": "immobilienscout24.de",
+    "terms": {
+      "url": "https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-kaufen"
+    },
+    "url": "https://www.immobilienscout24.de/Suche/de/berlin/berlin/wohnung-kaufen?pagenumber=1",
+    "zones": null,
+    "bytes": 3365,
+    "rung": "browser",
+    "bot_wall": [
+      "Ich bin kein Roboter"
+    ],
+    "read_error": "BotWallError: immobilienscout24.de served an anti-bot challenge (Ich bin kein Roboter); no listing can be read from this page",
+    "listings": 0,
+    "priced": 0,
+    "measured": 0,
+    "samples": []
+  },
+  {
+    "portal": "immowelt.de",
+    "terms": {
+      "postal_code": "10115",
+      "city": "Berlin",
+      "type": "any"
+    },
+    "url": "https://www.immowelt.de/suche/berlin/immobilien/kaufen",
+    "zones": null,
+    "bytes": 1185195,
+    "rung": "requests",
+    "bot_wall": [],
+    "listings": 32,
+    "priced": 32,
+    "measured": 31,
+    "samples": [
+      {
+        "url": "https://www.immowelt.de/expose/7cafd156-9476-4df1-bd67-2cc79b1dd250",
+        "description": "Wohnung zum Kauf - Erstbezug - Berlin - 769.000 € - 3 Zimmer, 106 m², Geschoss 4/4, frei ab sofort — Größer, Höher, Weiter - Die prägnante Turmarchitektur dominiert selbstbewusst die Platzlage an der südlichen Ecke des Kranoldplatzes. Der beeindruckende Eckaltbau aus der Gründerzeit glänzt nach der ...",
+        "price": "769000",
+        "price_text": "769.000 €",
+        "id": "26168RVAFVNW",
+        "currency": "EUR",
+        "platform": "immowelt.de",
+        "source": "",
+        "posted_date": "",
+        "postal_code": "12051",
+        "city": "Berlin",
+        "type": "Wohnung zum Kauf",
+        "livable_square_meters": 106,
+        "land_square_meters": 0,
+        "bedrooms_number": 0,
+        "rooms_number": 3.0,
+        "latitude": null,
+        "longitude": null,
+        "is_project": false,
+        "price_min": 0,
+        "price_max": 0,
+        "epc": "A+",
+        "previous_price": 0,
+        "condition": "",
+        "condition_reasons": []
+      },
+      {
+        "url": "https://www.immowelt.de/expose/2b921066-da00-4ee2-a62f-004b47874a99",
+        "description": "Wohnung zum Kauf - Berlin - 545.000 € - 2 Zimmer, 81,9 m², Geschoss 2/5, frei ab sofort — Nur rund 150 Meter vom Lietzensee in Charlottenburg entfernt erwartet Sie diese renovierte 2-Zimmer-Altbauwohnung mit Erker und großer Wohnküche. Sie liegt im 2. Obergeschoss des Vorderhauses an der ...",
+        "price": "545000",
+        "price_text": "545.000 €",
+        "id": "262D67AX2Z5Z",
+        "currency": "EUR",
+        "platform": "immowelt.de",
+        "source": "",
+        "posted_date": "",
+        "postal_code": "14057",
+        "city": "Berlin",
+        "type": "Wohnung zum Kauf",
+        "livable_square_meters": 81,
+        "land_square_meters": 0,
+        "bedrooms_number": 0,
+        "rooms_number": 2.0,
+        "latitude": null,
+        "longitude": null,
+        "is_project": false,
+        "price_min": 0,
+        "price_max": 0,
+        "epc": "C",
+        "previous_price": 0,
+        "condition": "",
+        "condition_reasons": []
+      }
+    ]
+  }
+]
