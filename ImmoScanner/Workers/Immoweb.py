@@ -2,6 +2,7 @@ import json
 import logging
 import re
 
+from bs4 import BeautifulSoup
 from price_parser import Price
 
 from ..Intellectuals.Renovation import epc_label
@@ -71,8 +72,18 @@ class Immoweb(RealEstateWorker):
         return href if href.startswith("http") else f"{BASE_URL}{href}"
 
     def get_property_information(self, result):
-        # e.g. "4 ch. · 140 m²"
-        return self.visible_text(result.select_one("p.card__information--property"))
+        # e.g. "4 ch. · 140 m²". Server-rendered cards keep the units in
+        # <iw-abbreviation :abbreviation="`m²`"> components, which carry no text
+        # until hydration, so they are spelled out here.
+        node = result.select_one("p.card__information--property")
+        if node is None:
+            return ""
+        node = BeautifulSoup(str(node), "html.parser")
+        for abbreviation in node.find_all("iw-abbreviation"):
+            abbreviation.replace_with(
+                (abbreviation.get(":abbreviation") or "").strip("`")
+            )
+        return self.visible_text(node)
 
     def get_bedrooms_number(self, result):
         match = re.search(r"(\d+)\s*ch", self.get_property_information(result))
@@ -179,17 +190,37 @@ class Immoweb(RealEstateWorker):
             result.select_one(".card__title-link")
         )
 
-        price = self.get_result_price(result)
-        real_estate_item.price_obj = price
-        real_estate_item.price = price.amount
-        real_estate_item.currency = self.currency_code(price.currency)
-        real_estate_item.price_text = price.amount_text
+        component = result.select_one("iw-price")
+        if component is not None and component.get(":price"):
+            self.read_price_component(real_estate_item, json.loads(component[":price"]))
+        else:
+            price = self.get_result_price(result)
+            real_estate_item.price_obj = price
+            real_estate_item.price = price.amount
+            real_estate_item.currency = self.currency_code(price.currency)
+            real_estate_item.price_text = price.amount_text
 
         real_estate_item.bedrooms_number = self.get_bedrooms_number(result)
         real_estate_item.livable_square_meters = self.get_livable_square_meters(result)
         real_estate_item.postal_code, real_estate_item.city = self.get_locality(result)
 
         return real_estate_item
+
+    @staticmethod
+    def read_price_component(real_estate_item, price):
+        # Server-rendered cards carry the price as JSON on <iw-price :price>;
+        # the visible amount only appears after hydration.
+        real_estate_item.price = price.get("mainValue") or 0
+        real_estate_item.price_text = price.get("mainDisplayPrice") or ""
+        real_estate_item.currency = "EUR"
+        real_estate_item.previous_price = price.get("oldValue") or 0
+        # A new-build development shows a range for the whole building.
+        real_estate_item.is_project = real_estate_item.price == 0 and bool(
+            price.get("minRangeValue")
+        )
+        if real_estate_item.is_project:
+            real_estate_item.price_min = price.get("minRangeValue") or 0
+            real_estate_item.price_max = price.get("maxRangeValue") or 0
 
     def url_builder(self, real_estate_research: RealEstateResearch, page=1):
         if real_estate_research.url:
