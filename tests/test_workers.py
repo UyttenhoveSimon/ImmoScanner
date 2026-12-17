@@ -93,6 +93,25 @@ class TestImmoweb:
             assert result.livable_square_meters > 0
             assert result.postal_code == "5000"
 
+    def test_reads_the_price_and_units_off_server_rendered_components(
+        self, immoweb, soup_of
+    ):
+        # Since December 2026 the cards hold no :classified JSON; the price sits
+        # on <iw-price :price> and the units on <iw-abbreviation>.
+        cards = soup_of("immoweb_search_components.html").select(immoweb.CARD_SELECTOR)
+        first, second, project = (immoweb.extract_findings(card) for card in cards)
+
+        assert (first.id, first.price, first.livable_square_meters) == (
+            "22064818",
+            341000,
+            100,
+        )
+        assert first.bedrooms_number == 3
+        assert (first.postal_code, first.city) == ("5000", "Namur")
+        assert (second.price, second.livable_square_meters) == (238050, 68)
+        assert project.is_project and not project.price
+        assert (project.price_min, project.price_max) == (191300, 382000)
+
     def test_reads_the_total_off_the_title(self, immoweb, soup_of):
         assert immoweb.total_results(soup_of("immoweb_search.html")) == 364
 
